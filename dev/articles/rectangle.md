@@ -19,7 +19,7 @@ particularly useful for rectangling:
 
 A very large number of data rectangling problems can be solved by
 combining
-[`jsonlite::read_json()`](https://jeroen.r-universe.dev/jsonlite/reference/read_json.html)
+[`jsonlite::read_json()`](https://rdrr.io/pkg/jsonlite/man/read_json.html)
 with these functions and a splash of dplyr (largely eliminating prior
 approaches that combined
 [`mutate()`](https://dplyr.tidyverse.org/reference/mutate.html) with
