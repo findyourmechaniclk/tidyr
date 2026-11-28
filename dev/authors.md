@@ -16,7 +16,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/tidyverse/tidyr/blob/cloudtune/eval-member-01-r0632-a955791205bf-c/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/tidyverse/tidyr/blob/cloudtune/eval-member-01-r0632-a955791205bf-a/DESCRIPTION)
 
 Wickham H, Vaughan D, Girlich M (2026). *tidyr: Tidy Messy Data*. R
 package version 1.3.2.9000, <https://tidyr.tidyverse.org>.
